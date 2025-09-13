@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Day 5: HTML Media Tags</title>
+</head>
+<body>
+    <h1><u> Welcome to the 5 Day Learning of Coder Army</u> </h1>
+   <a href="index.html">🏠 Home</a>
+  <h1>Day 5: HTML Media Tags</h1>
+  
+  <h2>1. The &lt;img&gt; Tag – Inserting Images</h2>
+  <p>The <code>&lt;img&gt;</code> tag is used to display images. It uses the <code>src</code> attribute to specify the file path and <code>alt</code> for alternative text.</p>
+
+  <h3>Example:</h3>
+  <pre>
+&lt;img src="images/sunset.jpg" alt="Sunset Image" width="300"&gt;
+  </pre>
+
+  <img src="images/sunset.jpg" alt="Sunset Image" width="300">
+
+  <hr>
+
+  <h2>2. The &lt;audio&gt; Tag – Playing Audio</h2>
+  <p>The <code>&lt;audio&gt;</code> tag is used to embed audio files like MP3s. Use <code>controls</code> to show play/pause buttons.</p>
+
+  <h3>Example:</h3>
+  <pre>
+&lt;audio controls&gt;
+  &lt;source src="media/song.mp3" type="audio/mpeg"&gt;
+  Your browser does not support the audio tag.
+&lt;/audio&gt;
+  </pre>
+
+  <audio controls>
+    <source src="media/song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <hr>
+
+  <h2>3. The &lt;video&gt; Tag – Embedding Videos</h2>
+  <p>The <code>&lt;video&gt;</code> tag allows you to display video content. Use <code>controls</code> for playback controls, and optionally add <code>width</code> and <code>poster</code>.</p>
+
+  <h3>Example:</h3>
+  <pre>
+&lt;video width="320" height="240" controls&gt;
+  &lt;source src="media/sample.mp4" type="video/mp4"&gt;
+  Your browser does not support the video tag.
+&lt;/video&gt;
+  </pre>
+
+  <video width="320" height="240" controls>
+    <source src="media/sample.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <hr>
+
+  <h2>4. The &lt;source&gt; Tag – Multiple Media Formats</h2>
+  <p>The <code>&lt;source&gt;</code> tag allows you to define multiple formats of media for better browser support.</p>
+
+  <h3>Example (Audio):</h3>
+  <pre>
+&lt;audio controls&gt;
+  &lt;source src="media/song.mp3" type="audio/mpeg"&gt;
+  &lt;source src="media/song.ogg" type="audio/ogg"&gt;
+&lt;/audio&gt;
+  </pre>
+
+  <h3>Example (Video):</h3>
+  <pre>
+&lt;video width="320" height="240" controls&gt;
+  &lt;source src="media/movie.mp4" type="video/mp4"&gt;
+  &lt;source src="media/movie.ogg" type="video/ogg"&gt;
+&lt;/video&gt;
+  </pre>
+
+  <hr>
+
+  <h2>5. The &lt;iframe&gt; Tag – Embedding External Media (e.g. YouTube)</h2>
+  <p>The <code>&lt;iframe&gt;</code> tag is used to embed other websites or online media like YouTube videos.</p>
+
+  <h3>Example:</h3>
+  <pre>
+&lt;iframe width="560" height="315" 
+  src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+  title="YouTube video" 
+  frameborder="0" 
+  allowfullscreen&gt;
+&lt;/iframe&gt;
+  </pre>
+
+  <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+    title="YouTube video" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+
+  <hr>
+
+  <h2>Summary of HTML Media Tags</h2>
+  <ul>
+    <li><strong>&lt;img&gt;</strong> – shows images (JPG, PNG, GIF, etc.)</li>
+    <li><strong>&lt;audio&gt;</strong> – embeds music/sound files (MP3, OGG)</li>
+    <li><strong>&lt;video&gt;</strong> – plays videos (MP4, WebM, OGG)</li>
+    <li><strong>&lt;source&gt;</strong> – provides multiple media formats</li>
+    <li><strong>&lt;iframe&gt;</strong> – shows external content like YouTube, websites</li>
+  </ul>
+
+  <p><strong>Tip:</strong> Always provide fallback content inside media tags in case the browser doesn’t support them.</p>
+
+  <hr>
+
+  <p>
+    <a href="index.html">🏠 Home</a> |
+    <a href="day4.html">← Back to Day 4</a> |
+    <a href="day6.html">Next → Day 6</a>
+  </p>
+
+</body>
+</html>
